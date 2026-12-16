@@ -3,10 +3,10 @@ import pandas as pd
 
 df = pd.read_csv("peliculas.csv")
 
-print("Filas y columnas:", df.shape)
-print("Columnas:", df.columns.tolist())
-print("Valores nulos:\n", df.isnull().sum())
-print(df.head())
+#print("Filas y columnas:", df.shape)
+#print("Columnas:", df.columns.tolist())
+#print("Valores nulos:\n", df.isnull().sum())
+#print(df.head())
 
 df_transformado = df[["titulo", "genero", "calificacion"]].copy()
 df_transformado["clasica"] = df["anio"] < 1995
